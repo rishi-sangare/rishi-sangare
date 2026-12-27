@@ -20,7 +20,7 @@
 
 **Portfolio: [rishi-sangare.github.io](https://rishi-sangare.github.io)**, a forward pass through a language model that ends in me. Ask it a question.
 
-I build **production LLM systems end to end** at [LD Technologies](https://github.com/Saachi-AI) (since Feb 2025): retrieval, orchestration, evals, security and the infra that keeps them up. My clients include a large Japanese recruiting database platform and a UK recruitment CRM, and I ship our own SaaS products.
+I build **production LLM systems end to end** at LD Technologies (since Feb 2025): retrieval, orchestration, evals, security and the infra that keeps them up. My clients include a large Japanese recruiting database platform and a UK recruitment CRM, and I ship our own SaaS products.
 
 - **LLM products, not demos.** Multi-turn LLM flows, multi-provider fallbacks, structured output that survives bad model responses.
 - **Search and evals.** Elasticsearch relevance, golden sets, recall@k, LLM-as-judge, bias probes. I measure before I claim.
@@ -86,7 +86,7 @@ Working systems I build and record before I pitch. Each one has a video walkthro
 
 | Project | What it is | Stack |
 |---|---|---|
-| Tamago AI services | LLM candidate ↔ job matching for a Japanese recruiting database: 3-turn pre-screening, ES retrieval, eval harness | FastAPI · Elasticsearch · Cerebras · Supabase |
+| Candidate matching service | LLM candidate ↔ job matching for a Japanese recruiting database: 3-turn pre-screening, ES retrieval, eval harness | FastAPI · Elasticsearch · Cerebras · Supabase |
 | Hybrid search ingestion | BM25 + vector search over job descriptions on AWS OpenSearch, switchable LLM extraction | FastAPI · OpenSearch · AWS CDK |
 | LinkedIn → ATS extension | Recruiter tool syncing LinkedIn profiles into a client ATS | Chrome · Lambda · DynamoDB |
 | Revenue Rail | Self-hosted n8n replacing Zapier: Stripe → Thinkific → Slack, duplicate-safe, 11/11 failure scenarios pass | n8n · Postgres · Docker |
