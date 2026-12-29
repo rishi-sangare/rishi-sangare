@@ -18,7 +18,7 @@ Each README explains how the results were measured and what they do not show.
 
 ## At LD Technologies
 
-- **LLM candidate matching** for a large Japanese recruiting platform: retrieval, LLM judges and evaluation, in English and Japanese. A low score turned out to be a faulty test set: recall@10 was 0.57, not 0.19, on the same outputs.
+- **LLM candidate matching** for a large Japanese recruiting platform: retrieval, LLM judges and evaluation, in English and Japanese. I built the search, the ranking and the tests that measure them.
 - **RefineCV**, a CV tool for recruitment agencies. Only engineer alongside the founder. Tested 24 LLMs on 61 scenarios and recommended one.
 - **Recruiter Copilot**, a Chrome extension with 11 releases and 400+ installs.
 - **CRM data migration** for a UK recruitment agency, as sole engineer.
